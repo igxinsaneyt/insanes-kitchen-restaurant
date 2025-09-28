@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Insane's Kitchen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header id="header" class="header">
+    <div class="container header__inner">
+      <div class="logo" aria-label="Insane's Kitchen logo">Insane's Kitchen</div>
+      <nav class="nav" aria-label="Main Navigation">
+        <button class="nav__toggle" aria-expanded="false" aria-controls="navMenu">☰</button>
+        <ul id="navMenu" class="nav__list">
+          <li><a class="nav__link" href="#home">Home</a></li>
+          <li><a class="nav__link" href="#about">About Us</a></li>
+          <li><a class="nav__link" data-trigger-trending="true" href="#trending">Today’s Trending</a></li>
+          <li><a class="nav__link" href="#menu">Menu</a></li>
+          <li><a class="nav__link" href="#booking">Booking</a></li>
+          <li><a class="nav__link" href="#gallery">Gallery</a></li>
+          <li><a class="nav__link" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home" class="main">
+    <section class="hero" aria-label="Hero">
+      <div class="container hero__inner">
+        <h1>Where Every Meal is a Celebration</h1>
+        <p>Authentic Punjabi richness meets bold Maharashtrian spice and irresistible non‑veg specials.</p>
+        <a href="#booking" class="btn btn--primary">Make a Reservation</a>
+      </div>
+    </section>
+
+    <section id="about" class="section section--about" aria-labelledby="about-title">
+      <div class="container">
+        <h2 id="about-title" class="section__title">About Us</h2>
+        <div class="about__card" data-animate="rise">
+          <p>
+            Welcome to Insane’s Kitchen — where every meal is a celebration of flavor and tradition. We blend
+            authentic Punjabi richness with the bold, home‑style spices of Maharashtra and a variety of irresistible
+            non‑veg specialties. Whether you’re joining us for a family dinner or a casual catch‑up, our chefs craft
+            each dish with fresh ingredients and passion. Come hungry, leave happy.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="trending" class="section section--trending" aria-labelledby="trending-title">
+      <div class="container">
+        <div class="trending__badge" aria-hidden="true">Hot Today</div>
+        <h2 id="trending-title" class="section__title">Today’s Trending</h2>
+        <div class="trending__stage">
+          <canvas id="trending-canvas" class="trending__canvas" aria-label="3D trending dishes"></canvas>
+          <div id="trending-fallback" class="trending__fallback" hidden>
+            <div class="card2d" data-veg>
+              <img src="images/menu/veg_angara.png" alt="Veg Angara" />
+              <div class="card2d__body">
+                <h3>Veg Angara <span>₹340</span></h3>
+                <p>Smoky, spiced and irresistible.</p>
+              </div>
+            </div>
+            <div class="card2d" data-nonveg>
+              <img src="images/menu/chicken_kolhapuri.png" alt="Chicken Kolhapuri" />
+              <div class="card2d__body">
+                <h3>Chicken Kolhapuri <span>₹300</span></h3>
+                <p>Bold Kolhapuri masala heat.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="menu" class="section section--menu" aria-labelledby="menu-title">
+      <div class="container">
+        <h2 id="menu-title" class="section__title">Our Menu</h2>
+        <div class="menu__filters" role="tablist" aria-label="Menu Filters">
+          <button class="chip active" role="tab" data-filter="all">All</button>
+          <button class="chip" role="tab" data-filter="maharashtrian">Maharashtrian</button>
+          <button class="chip" role="tab" data-filter="punjabi">Punjabi</button>
+          <button class="chip" role="tab" data-filter="nonveg">Non-veg</button>
+          <button class="chip" role="tab" data-filter="drinks">Drinks</button>
+        </div>
+        <ul id="menu-list" class="menu__list" aria-live="polite"></ul>
+      </div>
+    </section>
+
+    <section id="booking" class="section section--booking" aria-labelledby="booking-title">
+      <div class="container">
+        <h2 id="booking-title" class="section__title">Book a Table</h2>
+        <form id="booking-form" class="booking__form" novalidate>
+          <div class="grid">
+            <label>
+              <span>Date</span>
+              <input type="date" name="booking_date" required />
+            </label>
+            <label>
+              <span>Time</span>
+              <input type="time" name="booking_time" required />
+            </label>
+            <label>
+              <span>Full name</span>
+              <input type="text" name="full_name" placeholder="Your name" required />
+            </label>
+            <label>
+              <span>Email</span>
+              <input type="email" name="email" placeholder="you@example.com" required />
+            </label>
+            <label>
+              <span>Guests</span>
+              <input type="number" name="guests" min="1" max="30" step="1" value="2" required />
+            </label>
+            <label>
+              <span>Phone</span>
+              <input type="tel" name="phone" placeholder="98765 43210" required />
+            </label>
+            <label class="grid__full">
+              <span>Message (optional)</span>
+              <textarea name="message" rows="3" placeholder="Allergies, occasion, seating preference..."></textarea>
+            </label>
+          </div>
+          <button type="submit" class="btn btn--accent">MAKE RESERVATION</button>
+          <div id="booking-status" class="form__status" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+
+    <section id="gallery" class="section section--gallery" aria-labelledby="gallery-title">
+      <div class="container">
+        <h2 id="gallery-title" class="section__title">Explore our kitchen & signature plates</h2>
+        <div class="gallery" id="gallery-grid">
+          <!-- Images injected by JS -->
+        </div>
+        <dialog id="lightbox" class="lightbox" aria-label="Image preview">
+          <img id="lightbox-img" alt="Preview" />
+          <button id="lightbox-close" class="btn btn--ghost" aria-label="Close">Close</button>
+        </dialog>
+      </div>
+    </section>
+
+    <section id="contact" class="section section--contact" aria-labelledby="contact-title">
+      <div class="container">
+        <h2 id="contact-title" class="section__title">Reach Us</h2>
+        <div class="contact__card" id="contact-card" data-animate="pulse">
+          <ul class="contact__list">
+            <li><strong>Contact:</strong> <a href="tel:9579751950">9579751950</a></li>
+            <li><strong>Open:</strong> Monday to Sunday — 11:00 AM to 11:00 PM</li>
+            <li><strong>Address:</strong> R CITY MALL, Vishrambag, Sangli</li>
+          </ul>
+          <div class="social">
+            <a href="#" aria-label="YouTube" class="social__link"><img src="images/icons/youtube.png" alt="YouTube" /></a>
+            <a href="#" aria-label="Instagram" class="social__link"><img src="images/icons/instagram.png" alt="Instagram" /></a>
+            <a href="#" aria-label="WhatsApp" class="social__link"><img src="images/icons/whatsapp.png" alt="WhatsApp" /></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="year"></span> Insane's Kitchen. All rights reserved.</p>
+      <nav class="footer__nav" aria-label="Footer Navigation">
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#booking">Booking</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.160.0/build/three.module.js"
+      }
+    }
+  </script>
+  <script type="module" src="assets/js/trending-module.js" defer></script>
+  <script src="assets/js/menu.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+  <noscript>Your browser has JavaScript disabled; interactive features are limited.</noscript>
+  
+</body>
+</html>
+
+

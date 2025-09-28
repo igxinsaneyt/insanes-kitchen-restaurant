@@ -89,6 +89,10 @@ a{color:inherit;text-decoration:none}
 /* Booking */
 .section--booking{background:rgba(239,235,230,0.8);backdrop-filter:blur(10px)}
 .booking__form{background:rgba(255,255,255,0.95);border-radius:16px;padding:16px;box-shadow:var(--shadow);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,0.2)}
+.booking__demo{display:flex;justify-content:center}
+.booking__card{background:rgba(255,255,255,0.95);border-radius:16px;padding:24px;box-shadow:var(--shadow);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,0.2);text-align:center;max-width:500px}
+.booking__info{text-align:left;margin:20px 0}
+.booking__info p{margin:10px 0}
 .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
 .grid__full{grid-column:1/-1}
 label{display:flex;flex-direction:column;gap:6px;font-size:14px}

@@ -18,7 +18,7 @@
         <ul id="navMenu" class="nav__list">
           <li><a class="nav__link" href="#home">Home</a></li>
           <li><a class="nav__link" href="#about">About Us</a></li>
-          <li><a class="nav__link" data-trigger-trending="true" href="#trending">Today’s Trending</a></li>
+          <li><a class="nav__link" data-trigger-trending="true" href="#trending">Today's Trending</a></li>
           <li><a class="nav__link" href="#menu">Menu</a></li>
           <li><a class="nav__link" href="#booking">Booking</a></li>
           <li><a class="nav__link" href="#gallery">Gallery</a></li>
@@ -42,9 +42,9 @@
         <h2 id="about-title" class="section__title">About Us</h2>
         <div class="about__card" data-animate="rise">
           <p>
-            Welcome to Insane’s Kitchen — where every meal is a celebration of flavor and tradition. We blend
+            Welcome to Insane's Kitchen — where every meal is a celebration of flavor and tradition. We blend
             authentic Punjabi richness with the bold, home‑style spices of Maharashtra and a variety of irresistible
-            non‑veg specialties. Whether you’re joining us for a family dinner or a casual catch‑up, our chefs craft
+            non‑veg specialties. Whether you're joining us for a family dinner or a casual catch‑up, our chefs craft
             each dish with fresh ingredients and passion. Come hungry, leave happy.
           </p>
         </div>
@@ -54,7 +54,7 @@
     <section id="trending" class="section section--trending" aria-labelledby="trending-title">
       <div class="container">
         <div class="trending__badge" aria-hidden="true">Hot Today</div>
-        <h2 id="trending-title" class="section__title">Today’s Trending</h2>
+        <h2 id="trending-title" class="section__title">Today's Trending</h2>
         <div class="trending__stage">
           <canvas id="trending-canvas" class="trending__canvas" aria-label="3D trending dishes"></canvas>
           <div id="trending-fallback" class="trending__fallback" hidden>
@@ -94,40 +94,18 @@
     <section id="booking" class="section section--booking" aria-labelledby="booking-title">
       <div class="container">
         <h2 id="booking-title" class="section__title">Book a Table</h2>
-        <form id="booking-form" class="booking__form" novalidate>
-          <div class="grid">
-            <label>
-              <span>Date</span>
-              <input type="date" name="booking_date" required />
-            </label>
-            <label>
-              <span>Time</span>
-              <input type="time" name="booking_time" required />
-            </label>
-            <label>
-              <span>Full name</span>
-              <input type="text" name="full_name" placeholder="Your name" required />
-            </label>
-            <label>
-              <span>Email</span>
-              <input type="email" name="email" placeholder="you@example.com" required />
-            </label>
-            <label>
-              <span>Guests</span>
-              <input type="number" name="guests" min="1" max="30" step="1" value="2" required />
-            </label>
-            <label>
-              <span>Phone</span>
-              <input type="tel" name="phone" placeholder="98765 43210" required />
-            </label>
-            <label class="grid__full">
-              <span>Message (optional)</span>
-              <textarea name="message" rows="3" placeholder="Allergies, occasion, seating preference..."></textarea>
-            </label>
+        <div class="booking__demo">
+          <div class="booking__card">
+            <h3>🎉 Demo Version</h3>
+            <p>This is a static demo. For full booking functionality, please visit our restaurant or call us directly.</p>
+            <div class="booking__info">
+              <p><strong>📞 Phone:</strong> <a href="tel:9579751950">9579751950</a></p>
+              <p><strong>📍 Address:</strong> R CITY MALL, Vishrambag, Sangli</p>
+              <p><strong>🕒 Hours:</strong> Monday to Sunday — 11:00 AM to 11:00 PM</p>
+            </div>
+            <a href="tel:9579751950" class="btn btn--accent">Call Now to Book</a>
           </div>
-          <button type="submit" class="btn btn--accent">MAKE RESERVATION</button>
-          <div id="booking-status" class="form__status" role="status" aria-live="polite"></div>
-        </form>
+        </div>
       </div>
     </section>
 
@@ -191,5 +169,3 @@
   
 </body>
 </html>
-
-
